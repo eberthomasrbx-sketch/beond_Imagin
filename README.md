@@ -2,8 +2,7 @@
 # PROJECT: Comprehensive Overview of Reliance Industries Limited and Prediction System
 
 # AUTHORS:
-#  Eber Thomas      (PRN: 24020622102 | Roll No: 2121)
-#  Nidhi Shah Teli  (PRN: 24020622189 | Roll No: 2338)
+#  Eber Thomas
 
 # DATE: 
 # January 2026
