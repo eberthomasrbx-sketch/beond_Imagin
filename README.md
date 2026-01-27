@@ -263,7 +263,7 @@ plt.ylabel("Price")
 plt.legend()
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png)
+![Project Screenshot](Image/Graph_1.png)
 
 # GRAPH 2: Bar Graph – RMSE Comparison
 # Different shape: Bar chart comparison
@@ -277,7 +277,7 @@ plt.title("RMSE Comparison of Models")
 plt.ylabel("RMSE")
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png)
+![Project Screenshot](Image/Graph_2.png)
 
 # GRAPH 3: Histogram – Distribution of Closing Prices
 # Different shape: Histogram
@@ -289,7 +289,7 @@ plt.xlabel("Closing Price")
 plt.ylabel("Frequency")
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png)
+![Project Screenshot](Image/Graph_3.png)
 
 # GRAPH 4: Box Plot – Price Spread (Seaborn)
 # Different shape: Box plot (statistical view)
@@ -300,7 +300,7 @@ plt.title("Stock Price Spread")
 plt.ylabel("Price")
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png)
+![Project Screenshot](Image/Graph_4.png)
 
 # GRAPH 5: Scatter Plot – Volume vs Closing Price
 # Different shape: Scatter plot
@@ -312,7 +312,7 @@ plt.xlabel("Volume")
 plt.ylabel("Close Price")
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png)
+![Project Screenshot](Image/Graph_5.png)
 
 # GRAPH 6:Area Chart – Closing Price Over Time
 plt.figure(figsize=(12,6))
@@ -324,7 +324,7 @@ plt.tight_layout()
 plt.savefig("area_close_price.png")
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png)
+![Project Screenshot](Image/Graph_6.png)
 
 # Graph 7:Pie Chart – Average Price Contribution
 avg_prices = [
@@ -343,7 +343,7 @@ plt.title("Average Price Contribution (Pie Chart)")
 plt.savefig("price_pie_chart.png")
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png)
+![Project Screenshot](Image/Graph_7.png)
 
 # Graph 8:Horizontal Bar Chart – Top 10 Highest Volumes
 top_volume = df.sort_values(by='Volume', ascending=False).head(10)
@@ -357,7 +357,7 @@ plt.tight_layout()
 plt.savefig("top_volume_barh.png")
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png)
+![Project Screenshot](Image/Graph_8.png)
 
 # Graph 9:Violin Plot – Distribution of Closing Prices
 plt.figure(figsize=(8,6))
@@ -367,7 +367,7 @@ plt.ylabel("Close Price")
 plt.savefig("violin_close_price.png")
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png)
+![Project Screenshot](Image/Graph_9.png)
 
 # Graph 10:Heatmap – Correlation Between Numerical Columns
 plt.figure(figsize=(8,6))
@@ -379,5 +379,5 @@ plt.tight_layout()
 plt.savefig("correlation_heatmap.png")
 plt.show()
 
-![Project Screenshot](Image/Graphical_Analysis_Compare.png) 
+![Project Screenshot](Image/Graph_10.png) 
 
