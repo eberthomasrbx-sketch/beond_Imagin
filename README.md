@@ -246,7 +246,7 @@ plt.legend()
 plt.title('Prediction: ML vs DL')
 plt.show()
 
-![Project Screenshot](Image/Graphical Analysis Compare.png)
+![Project Screenshot](Image/Graphical_Analysis_Compare.png)
 
 # V. Data Visulisation
 
